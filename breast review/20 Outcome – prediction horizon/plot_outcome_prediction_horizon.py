@@ -25,7 +25,7 @@ OUTPUT = 'outcome_prediction_horizon.png'
 
 MULTI = False          # True = cell holds several values separated by ";"
 # Labels recorded in slightly different ways that mean the same thing
-RENAME = {'Follow-up/unspecified': 'Follow-up or unspecified', 'In-hospital/perioperative': 'In-hospital or perioperative'}
+RENAME = {'Follow-up/unspecified': 'Follow-up or unspecified', 'In-hospital/perioperative': 'In-hospital or perioperative', '30-day; In-hospital or perioperative': '30-day'}
 # Free-text answers grouped into short categories (only used for free-text columns)
 GROUPS = {}
 # For numeric columns: (lower bound inclusive, upper bound exclusive, label)
